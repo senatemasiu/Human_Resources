@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Masiu Company HR Portal – Employee Benefits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="topbar"><strong>Masiu Company HR Portal</strong> — Empowering our people to grow, thrive, and lead. 🌿</div>
+
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+      <div class="logo"><div class="logo-mark">👥</div>Masiu <span>Company</span></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="culture.html">Company Culture</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="benefits.html" class="active" aria-current="page">Benefits</a></li>
+        <li><a href="training.html">Training</a></li>
+        <li><a href="careers.html" class="nav-cta">View Jobs</a></li>
+      </ul>
+      <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">&#9776;</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="page-header" aria-label="Page header">
+      <div class="ph-inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span>/</span><span>Employee Benefits</span>
+        </nav>
+        <h1>Employee Benefits</h1>
+        <p>We take care of our people with a comprehensive package designed to support your health, wealth, and happiness.</p>
+      </div>
+    </section>
+
+    <!-- BENEFITS GRID -->
+    <section class="section" aria-labelledby="benefits-heading">
+      <div class="section-inner">
+        <p class="label">Total Rewards</p>
+        <h2 class="section-title" id="benefits-heading">Your Complete Benefits Package</h2>
+        <p class="section-sub">Everything you need to live well and work well — included as part of your Masiu Company employment.</p>
+        <div class="benefits-grid">
+          <article class="benefit-card"><div class="b-icon">🏥</div><h4>Medical Aid</h4><p>Full medical cover for you and your dependents, including dental and optical benefits.</p></article>
+          <article class="benefit-card"><div class="b-icon">💰</div><h4>Pension Fund</h4><p>Company-matched retirement contributions of up to 10% of your monthly salary.</p></article>
+          <article class="benefit-card"><div class="b-icon">🏖️</div><h4>Annual Leave</h4><p>21 days paid leave per year, plus additional family responsibility and sick leave days.</p></article>
+          <article class="benefit-card"><div class="b-icon">🏠</div><h4>Remote Work</h4><p>Flexible hybrid work arrangements and a home-office equipment allowance of M5,000.</p></article>
+          <article class="benefit-card"><div class="b-icon">🎓</div><h4>Study Assistance</h4><p>Up to M8,000 per year for approved courses and professional certifications.</p></article>
+          <article class="benefit-card"><div class="b-icon">🍽️</div><h4>Meal Allowance</h4><p>Daily meal vouchers and subsidised canteen access at all Masiu Company office locations.</p></article>
+          <article class="benefit-card"><div class="b-icon">🧘</div><h4>Wellness Programme</h4><p>Free EAP counselling, gym memberships, and mindfulness app subscriptions for all staff.</p></article>
+          <article class="benefit-card"><div class="b-icon">👶</div><h4>Parental Leave</h4><p>4 months fully paid maternity leave and 4 weeks fully paid paternity leave.</p></article>
+          <article class="benefit-card"><div class="b-icon">🚗</div><h4>Travel Allowance</h4><p>Monthly transport subsidy and company vehicle provided for senior management roles.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- POLICY DOCUMENTS & INTERNAL LINKS -->
+    <section class="section bg-surface" aria-labelledby="policy-docs-heading">
+      <div class="section-inner">
+        <div class="two-col">
+          <div>
+            <p class="label">Policy Documents</p>
+            <h2 class="section-title" id="policy-docs-heading">Benefits Policy Library</h2>
+            <p>Access all official benefits policies, rules, and application forms below. All documents are reviewed annually and kept up to date.</p>
+
+            <!-- Unordered list for policy documents — internal links -->
+            <ul style="display:flex;flex-direction:column;gap:0.75rem;margin-top:1.5rem;list-style:none;padding:0;">
+              <li><a href="#medical"   class="policy-link"><div class="pl-icon">🏥</div> Medical Aid Scheme Policy</a></li>
+              <li><a href="#pension"   class="policy-link"><div class="pl-icon">💰</div> Pension &amp; Provident Fund Rules</a></li>
+              <li><a href="#leave"     class="policy-link"><div class="pl-icon">📅</div> Leave Policy — Full Document</a></li>
+              <li><a href="#wellness"  class="policy-link"><div class="pl-icon">🧘</div> Employee Wellness Programme Guide</a></li>
+              <li><a href="#study"     class="policy-link"><div class="pl-icon">🎓</div> Study Assistance Application Form</a></li>
+            </ul>
+          </div>
+          <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=600&q=80" alt="Masiu Company employee enjoying workplace benefits"/>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFITS SUMMARY LIST -->
+    <section class="section bg-dark" aria-labelledby="summary-heading">
+      <div class="section-inner">
+        <p class="label">Quick Summary</p>
+        <h2 class="section-title" id="summary-heading">Benefits at a Glance</h2>
+        <p class="section-sub">A quick overview of everything included in your Masiu Company employment package.</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;">
+          <div>
+            <h3 style="color:#fff;font-family:var(--font-display);margin-bottom:1rem;">Health &amp; Wellness</h3>
+            <ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:0.5rem;">
+              <li style="color:rgba(255,255,255,0.75);font-size:0.9rem;">✅ Full medical aid — employee + family</li>
+              <li style="color:rgba(255,255,255,0.75);font-size:0.9rem;">✅ Dental and optical cover</li>
+              <li style="color:rgba(255,255,255,0.75);font-size:0.9rem;">✅ Free EAP counselling services</li>
+              <li style="color:rgba(255,255,255,0.75);font-size:0.9rem;">✅ Gym membership subsidy</li>
+              <li style="color:rgba(255,255,255,0.75);font-size:0.9rem;">✅ Mindfulness app subscription</li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="color:#fff;font-family:var(--font-display);margin-bottom:1rem;">Financial &amp; Career</h3>
+            <ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:0.5rem;">
+              <li style="color:rgba(255,255,255,0.75);font-size:0.9rem;">✅ 10% matched pension contributions</li>
+              <li style="color:rgba(255,255,255,0.75);font-size:0.9rem;">✅ Up to M8,000/year study assistance</li>
+              <li style="color:rgba(255,255,255,0.75);font-size:0.9rem;">✅ 21 days paid annual leave</li>
+              <li style="color:rgba(255,255,255,0.75);font-size:0.9rem;">✅ 4 months paid maternity leave</li>
+              <li style="color:rgba(255,255,255,0.75);font-size:0.9rem;">✅ Monthly transport allowance</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="cta-banner">
+      <h2>Questions About Your Benefits?</h2>
+      <p>Our Benefits team is here to help. Reach out any time and we will respond within 24 hours.</p>
+      <div class="cta-btns">
+        <a href="mailto:benefits@masiu-company.com" class="btn-white">Contact Benefits Team</a>
+        <a href="training.html" class="btn-outline" style="border-color:rgba(255,255,255,0.4);color:#fff;">Explore Training</a>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">Masiu <span>Company</span></div><p>The Masiu Company HR Portal — your central hub for people, culture, careers, and growth.</p></div>
+      <div class="footer-col"><h4>Portal</h4><ul><li><a href="index.html">Home</a></li><li><a href="culture.html">Company Culture</a></li><li><a href="careers.html">Careers</a></li><li><a href="benefits.html">Benefits</a></li><li><a href="training.html">Training</a></li></ul></div>
+      <div class="footer-col"><h4>HR Policies</h4><ul><li><a href="#leave-policy">Leave Policy</a></li><li><a href="#code-of-conduct">Code of Conduct</a></li><li><a href="#remote-work">Remote Work</a></li><li><a href="#anti-harassment">Anti-Harassment</a></li></ul></div>
+      <div class="footer-col"><h4>Contact HR</h4><ul><li><a href="mailto:hr@masiu-company.com">hr@masiu-company.com</a></li><li><a href="tel:+26622315800">+266 22 315 800</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2025 Masiu Company Human Resources Portal. All rights reserved.</span><span>Maseru, Lesotho 🇱🇸</span></div>
+  </footer>
+  <script>function toggleMenu(){document.getElementById('navLinks').classList.toggle('open');}</script>
+</body>
+</html>

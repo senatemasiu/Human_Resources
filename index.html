@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Masiu Company HR Portal – Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <strong>Masiu Company HR Portal</strong> — Empowering our people to grow, thrive, and lead. 🌿
+  </div>
+
+  <!-- HEADER & NAVIGATION -->
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+      <div class="logo">
+        <div class="logo-mark">👥</div>
+        Masiu <span>Company</span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+        <li><a href="culture.html">Company Culture</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="benefits.html">Benefits</a></li>
+        <li><a href="training.html">Training</a></li>
+        <li><a href="careers.html" class="nav-cta">View Jobs</a></li>
+      </ul>
+      <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">&#9776;</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" aria-label="Welcome banner">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-inner">
+        <div class="hero-left">
+          <p class="hero-pill anim-1">🌿 Masiu Company People &amp; Culture</p>
+          <h1 class="anim-2">Your Career,<br/>Our <em>Commitment.</em></h1>
+          <p class="hero-desc anim-3">
+            The Masiu Company HR Portal is your central hub for everything people-related — open jobs,
+            employee benefits, training programmes, HR policies, and company culture.
+          </p>
+          <div class="hero-actions anim-4">
+            <a href="careers.html" class="btn-primary">Browse Open Roles →</a>
+            <a href="culture.html" class="btn-outline" style="color:rgba(255,255,255,0.8);border-color:rgba(255,255,255,0.3);">Our Culture</a>
+          </div>
+          <div class="hero-stats anim-4">
+            <div class="hero-stat"><strong>1,200+</strong><span>Employees</span></div>
+            <div class="hero-stat"><strong>18</strong><span>Open Roles</span></div>
+            <div class="hero-stat"><strong>94%</strong><span>Satisfaction</span></div>
+            <div class="hero-stat"><strong>12</strong><span>Countries</span></div>
+          </div>
+        </div>
+        <div class="hero-right" aria-hidden="true">
+          <img class="hero-img" src="https://blog.uwohoo.com/wp-content/uploads/2019/03/HR-image.jpg" alt="Masiu Company team collaborating"/>
+          <div class="hero-badge"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUICK INTERNAL NAVIGATION LINKS -->
+    <nav class="quick-nav" aria-label="Quick page links">
+      <div class="quick-nav-inner">
+        <a href="index.html"   class="qn-link active">🏠 Home</a>
+        <a href="culture.html" class="qn-link">🌍 Company Culture</a>
+        <a href="careers.html" class="qn-link">💼 Careers</a>
+        <a href="benefits.html"class="qn-link">🎁 Benefits</a>
+        <a href="training.html"class="qn-link">📚 Training</a>
+        <a href="#policies"    class="qn-link">📋 Policies</a>
+      </div>
+    </nav>
+
+    <!-- FEATURE CARDS -->
+    <section class="section" aria-labelledby="portal-heading">
+      <div class="section-inner">
+        <p class="label">What We Offer</p>
+        <h2 class="section-title" id="portal-heading">Everything HR, In One Place</h2>
+        <p class="section-sub">Access all your HR needs from one central portal, designed around your employee experience.</p>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="f-icon">🌍</div>
+            <h3>Company Culture</h3>
+            <p>Explore our values, DEI initiatives, and what makes Masiu Company a remarkable place to build your career.</p>
+            <a href="culture.html" class="f-link">Explore Culture →</a>
+          </article>
+          <article class="feature-card">
+            <div class="f-icon">💼</div>
+            <h3>Careers &amp; Recruitment</h3>
+            <p>Browse the latest vacancies, understand our hiring process, and take the next step in your journey.</p>
+            <a href="careers.html" class="f-link">View Vacancies →</a>
+          </article>
+          <article class="feature-card">
+            <div class="f-icon">🎁</div>
+            <h3>Employee Benefits</h3>
+            <p>Comprehensive health, pension, wellness and lifestyle benefits designed to support your whole life.</p>
+            <a href="benefits.html" class="f-link">See Benefits →</a>
+          </article>
+          <article class="feature-card">
+            <div class="f-icon">📚</div>
+            <h3>Training &amp; Development</h3>
+            <p>Grow your skills with curated courses, mentorship programmes, and leadership development tracks.</p>
+            <a href="training.html" class="f-link">Start Learning →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section bg-surface" aria-labelledby="about-heading">
+      <div class="section-inner">
+        <div class="two-col">
+          <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?w=700&q=80" alt="Masiu Company team in a meeting"/>
+          <div>
+            <p class="label">About Masiu Company</p>
+            <h2 class="section-title" id="about-heading">People Are Our Greatest Asset</h2>
+            <p>At Masiu Company, we believe exceptional organisations are built by exceptional people. Our HR team is dedicated to creating an environment where every employee can thrive and do the best work of their lives.</p>
+            <p>From your first day onboarding to your leadership journey, we support you every step of the way with world-class HR services, tools, and programmes.</p>
+
+            <!-- Unordered list - satisfies Lists & Links requirement -->
+            <ul style="margin:1.5rem 0; color:var(--text-muted); display:flex; flex-direction:column; gap:0.5rem; padding-left:0; list-style:none;">
+              <li style="display:flex;gap:0.75rem;align-items:center;"><span style="color:var(--green);font-size:1.1rem;">✅</span> Inclusive, diverse and supportive work environment</li>
+              <li style="display:flex;gap:0.75rem;align-items:center;"><span style="color:var(--green);font-size:1.1rem;">✅</span> Competitive salaries and comprehensive benefits</li>
+              <li style="display:flex;gap:0.75rem;align-items:center;"><span style="color:var(--green);font-size:1.1rem;">✅</span> Ongoing training and career development opportunities</li>
+              <li style="display:flex;gap:0.75rem;align-items:center;"><span style="color:var(--green);font-size:1.1rem;">✅</span> Hybrid and remote work flexibility</li>
+            </ul>
+            <div style="display:flex;gap:1rem;flex-wrap:wrap;">
+              <a href="culture.html" class="btn-primary">Our Values</a>
+              <a href="careers.html" class="btn-outline">Join the Team</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STAFF / TEAM IMAGES -->
+    <section class="section" aria-labelledby="team-heading">
+      <div class="section-inner">
+        <p class="label">Meet the Team</p>
+        <h2 class="section-title" id="team-heading">Your HR Team</h2>
+        <p class="section-sub">We are here to help. Reach out to any member of our HR team directly.</p>
+        <div class="staff-grid">
+          <article class="staff-card">
+            <img src="https://imgcdn.stablediffusionweb.com/2024/5/14/86c64df0-9fe8-4c4e-8174-42e02880ce2e.jpg" alt="Sarah Mokoena – HR Director"/>
+            <h4>Lineo Mokoena</h4>
+            <p>sarah.m@masiu-company.com</p>
+            <span class="staff-role">HR Director</span>
+          </article>
+          <article class="staff-card">
+            <img src="https://img.freepik.com/premium-photo/africanamerican-businessman-stylish-clothes-street_210687-2965.jpg" alt="James Nkosi – Recruitment Manager"/>
+            <h4>James Nkosi</h4>
+            <p>james.n@masiu-company.com</p>
+            <span class="staff-role">Recruitment</span>
+          </article>
+          <article class="staff-card">
+            <img src="https://img.freepik.com/premium-photo/professional-female-businesswoman-office-setting-corporate-diversity-leadership-workplace_91645-1279.jpg" alt="Lerato Dlamini – L&D Specialist"/>
+            <h4>Lerato Dlamini</h4>
+            <p>lerato.d@masiu-company.com</p>
+            <span class="staff-role">L&amp;D Specialist</span>
+          </article>
+          <article class="staff-card">
+            <img src="https://static.vecteezy.com/system/resources/previews/059/915/946/non_2x/black-man-in-black-tuxedo-free-png.png" alt="David Sithole – Benefits Coordinator"/>
+            <h4>David Sithole</h4>
+            <p>david.s@masiu-company.com</p>
+            <span class="staff-role">Benefits</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HR POLICIES — INTERNAL LINKS -->
+    <section class="section bg-surface" id="policies" aria-labelledby="policy-heading">
+      <div class="section-inner">
+        <p class="label">Policies &amp; Documents</p>
+        <h2 class="section-title" id="policy-heading">HR Policy Library</h2>
+        <p class="section-sub">Quick access to all key HR policies and official documents.</p>
+        <div class="policy-grid">
+          <a href="#leave-policy"      class="policy-link"><div class="pl-icon">📅</div> Leave &amp; Absence Policy</a>
+          <a href="#code-of-conduct"   class="policy-link"><div class="pl-icon">📋</div> Code of Conduct</a>
+          <a href="#remote-work"       class="policy-link"><div class="pl-icon">🏠</div> Remote Work Policy</a>
+          <a href="#anti-harassment"   class="policy-link"><div class="pl-icon">🛡️</div> Anti-Harassment Policy</a>
+          <a href="#performance"       class="policy-link"><div class="pl-icon">📊</div> Performance Review Guidelines</a>
+          <a href="#benefits-policy"   class="policy-link"><div class="pl-icon">🎁</div> Benefits &amp; Compensation Policy</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EMPLOYEE TESTIMONIALS -->
+    <section class="section bg-dark" aria-labelledby="stories-heading">
+      <div class="section-inner">
+        <p class="label">Employee Stories</p>
+        <h2 class="section-title" id="stories-heading">What Our People Say</h2>
+        <p class="section-sub">Real words from real Masiu Company employees.</p>
+        <div class="testi-grid">
+          <article class="testi-card">
+            <p>"Masiu Company has given me every opportunity to grow. The training programmes here are genuinely world-class and my manager has been incredibly supportive."</p>
+            <div class="testi-author">
+              <img src="https://static.vecteezy.com/system/resources/thumbnails/040/970/056/small_2x/ai-generated-confident-and-happy-female-executive-with-a-smile-showcasing-leadership-and-success-as-a-young-entrepreneur-in-a-corporate-setting-photo.jpg" alt="Amira Hassan"/>
+              <div><strong>Amira Hassan</strong><span>Senior Engineer · 3 years</span></div>
+            </div>
+          </article>
+          <article class="testi-card">
+            <p>"The culture at Masiu Company is unlike anywhere I have worked before. People genuinely care about each other and the work we do together truly matters."</p>
+            <div class="testi-author">
+              <img src="https://static.vecteezy.com/system/resources/thumbnails/035/880/992/small_2x/ai-generated-businessman-isolated-on-transparent-background-free-png.png" alt="Carlos Mendez"/>
+              <div><strong>Carlos Mendez</strong><span>Product Designer · 2 years</span></div>
+            </div>
+          </article>
+          <article class="testi-card">
+            <p>"As a working mother, the parental leave and flexible work policy made all the difference. I felt valued and supported at every single stage."</p>
+            <div class="testi-author">
+              <img src="https://static.vecteezy.com/system/resources/thumbnails/054/365/714/small_2x/elegant-woman-with-curly-hair-and-makeup-free-photo.jpg" alt="Priya Sharma"/>
+              <div><strong>Priya Sharma</strong><span>Data Analyst · 4 years</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <div class="cta-banner">
+      <h2>Ready to Join Masiu Company?</h2>
+      <p>Explore our open roles and take the next step in your career journey today.</p>
+      <div class="cta-btns">
+        <a href="careers.html"  class="btn-white">Browse Open Roles</a>
+        <a href="training.html" class="btn-outline" style="border-color:rgba(255,255,255,0.4);color:#fff;">Explore Training</a>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">Masiu <span>Company</span></div>
+        <p>The Masiu Company HR Portal — your central hub for people, culture, careers, and growth.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Portal</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="culture.html">Company Culture</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="benefits.html">Benefits</a></li>
+          <li><a href="training.html">Training</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>HR Policies</h4>
+        <ul>
+          <li><a href="#leave-policy">Leave Policy</a></li>
+          <li><a href="#code-of-conduct">Code of Conduct</a></li>
+          <li><a href="#remote-work">Remote Work</a></li>
+          <li><a href="#anti-harassment">Anti-Harassment</a></li>
+          <li><a href="#performance">Performance Reviews</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact HR</h4>
+        <ul>
+          <li><a href="mailto:hr@masiu-company.com">hr@masiu-company.com</a></li>
+          <li><a href="tel:+26622315800">+266 22 315 800</a></li>
+          <li><a href="mailto:careers@masiu-company.com">careers@masiu-company.com</a></li>
+          <li><a href="mailto:learning@masiu-company.com">learning@masiu-company.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2025 Masiu Company Human Resources Portal. All rights reserved.</span>
+      <span>Maseru, Lesotho 🇱🇸</span>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>

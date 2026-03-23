@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Masiu Company HR Portal – Company Culture</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="topbar"><strong>Masiu Company HR Portal</strong> — Empowering our people to grow, thrive, and lead. 🌿</div>
+
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+      <div class="logo"><div class="logo-mark">👥</div>Masiu <span>Company</span></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="culture.html" class="active" aria-current="page">Company Culture</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="benefits.html">Benefits</a></li>
+        <li><a href="training.html">Training</a></li>
+        <li><a href="careers.html" class="nav-cta">View Jobs</a></li>
+      </ul>
+      <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">&#9776;</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="page-header" aria-label="Page header">
+      <div class="ph-inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span>/</span><span>Company Culture</span>
+        </nav>
+        <h1>Our Company Culture</h1>
+        <p>We believe great work begins with great people — supported by a culture of trust, inclusion, and shared purpose.</p>
+      </div>
+    </section>
+
+    <!-- ABOUT OUR CULTURE -->
+    <section class="section" aria-labelledby="culture-heading">
+      <div class="section-inner">
+        <div class="two-col">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=700&q=80" alt="Masiu Company employees collaborating in a bright office"/>
+          <div>
+            <p class="label">Who We Are</p>
+            <h2 class="section-title" id="culture-heading">Built on Shared Values</h2>
+            <p>At Masiu Company, culture is not a poster on the wall — it is lived every day through how we collaborate, celebrate wins, and support each other through challenges.</p>
+            <p>Our diverse team spans 12 countries, bringing together unique perspectives to solve complex problems and deliver outstanding results.</p>
+
+            <!-- ORDERED LIST — satisfies Lists & Links requirement -->
+            <ol style="margin:1.5rem 0 0; padding-left:1.3rem; color:var(--text-muted); display:flex; flex-direction:column; gap:0.5rem;">
+              <li>We lead with integrity in every interaction</li>
+              <li>We celebrate diversity and champion inclusion</li>
+              <li>We invest continuously in our people's growth</li>
+              <li>We balance high performance with personal wellbeing</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE VALUES -->
+    <section class="section bg-surface" aria-labelledby="values-heading">
+      <div class="section-inner">
+        <p class="label">What We Stand For</p>
+        <h2 class="section-title" id="values-heading">Our Core Values</h2>
+        <p class="section-sub">Six values that guide every decision and every action we take at Masiu Company.</p>
+        <div class="values-grid">
+          <article class="value-card"><div class="vi">🤝</div><h4>Integrity</h4><p>We do what we say. Transparency and honesty are non-negotiable at every level of the organisation.</p></article>
+          <article class="value-card"><div class="vi">🌍</div><h4>Inclusion</h4><p>Every voice matters. We champion diversity and create environments where all employees truly belong.</p></article>
+          <article class="value-card"><div class="vi">💡</div><h4>Innovation</h4><p>We encourage bold thinking, embrace calculated risk, and reward curiosity and creative problem-solving.</p></article>
+          <article class="value-card"><div class="vi">🌱</div><h4>Growth</h4><p>We invest in our people's professional and personal development — because your growth is our growth.</p></article>
+          <article class="value-card"><div class="vi">⚖️</div><h4>Balance</h4><p>Sustainable performance matters. We promote healthy work-life integration and wellbeing for all staff.</p></article>
+          <article class="value-card"><div class="vi">🏆</div><h4>Excellence</h4><p>We hold ourselves to high standards and celebrate achievements — big milestones and small wins alike.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STAFF IMAGES -->
+    <section class="section" aria-labelledby="faces-heading">
+      <div class="section-inner">
+        <p class="label">Our People</p>
+        <h2 class="section-title" id="faces-heading">Faces of Masiu Company</h2>
+        <p class="section-sub">Our team is our greatest strength — talented, passionate and dedicated.</p>
+        <div class="staff-grid">
+          <article class="staff-card"><img src="https://randomuser.me/api/portraits/women/22.jpg" alt="Amira Hassan – Senior Engineer"/><h4>Amira Hassan</h4><p>amira.h@masiu-company.com</p><span class="staff-role">Engineering</span></article>
+          <article class="staff-card"><img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Carlos Mendez – Product Designer"/><h4>Carlos Mendez</h4><p>carlos.m@masiu-company.com</p><span class="staff-role">Design</span></article>
+          <article class="staff-card"><img src="https://randomuser.me/api/portraits/women/55.jpg" alt="Priya Sharma – Data Analyst"/><h4>Priya Sharma</h4><p>priya.s@masiu-company.com</p><span class="staff-role">Analytics</span></article>
+          <article class="staff-card"><img src="https://randomuser.me/api/portraits/men/18.jpg" alt="Tom Okafor – Marketing Lead"/><h4>Tom Okafor</h4><p>tom.o@masiu-company.com</p><span class="staff-role">Marketing</span></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEI COMMITMENTS -->
+    <section class="section bg-dark" aria-labelledby="dei-heading">
+      <div class="section-inner">
+        <p class="label">Diversity &amp; Inclusion</p>
+        <h2 class="section-title" id="dei-heading">Our DEI Commitments</h2>
+        <p class="section-sub">Building a workplace that reflects the diversity of the world we serve.</p>
+        <div class="policy-grid">
+          <a href="#dei-report"   class="policy-link" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1);color:rgba(255,255,255,0.85);"><div class="pl-icon">🌈</div> Annual DEI Report — Published January</a>
+          <a href="#wil"          class="policy-link" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1);color:rgba(255,255,255,0.85);"><div class="pl-icon">🤲</div> Women in Leadership Programme</a>
+          <a href="#accessibility"class="policy-link" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1);color:rgba(255,255,255,0.85);"><div class="pl-icon">♿</div> Accessibility &amp; Disability Framework</a>
+          <a href="#culture-days" class="policy-link" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1);color:rgba(255,255,255,0.85);"><div class="pl-icon">🎊</div> Cultural Celebration Days — 20+ per Year</a>
+          <a href="#volunteer"    class="policy-link" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1);color:rgba(255,255,255,0.85);"><div class="pl-icon">🌱</div> ESG Employee Volunteer Programme</a>
+          <a href="#pay-equity"   class="policy-link" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1);color:rgba(255,255,255,0.85);"><div class="pl-icon">💰</div> Pay Equity &amp; Transparency Policy</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="cta-banner">
+      <h2>Come Experience the Masiu Company Culture</h2>
+      <p>See our open roles and become part of a team that truly values its people.</p>
+      <div class="cta-btns">
+        <a href="careers.html"  class="btn-white">View Open Roles</a>
+        <a href="benefits.html" class="btn-outline" style="border-color:rgba(255,255,255,0.4);color:#fff;">Our Benefits</a>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">Masiu <span>Company</span></div><p>The Masiu Company HR Portal — your central hub for people, culture, careers, and growth.</p></div>
+      <div class="footer-col"><h4>Portal</h4><ul><li><a href="index.html">Home</a></li><li><a href="culture.html">Company Culture</a></li><li><a href="careers.html">Careers</a></li><li><a href="benefits.html">Benefits</a></li><li><a href="training.html">Training</a></li></ul></div>
+      <div class="footer-col"><h4>HR Policies</h4><ul><li><a href="#leave-policy">Leave Policy</a></li><li><a href="#code-of-conduct">Code of Conduct</a></li><li><a href="#remote-work">Remote Work</a></li><li><a href="#anti-harassment">Anti-Harassment</a></li></ul></div>
+      <div class="footer-col"><h4>Contact HR</h4><ul><li><a href="mailto:hr@masiu-company.com">hr@masiu-company.com</a></li><li><a href="tel:+26622315800">+266 22 315 800</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2025 Masiu Company Human Resources Portal. All rights reserved.</span><span>Maseru, Lesotho 🇱🇸</span></div>
+  </footer>
+  <script>function toggleMenu(){document.getElementById('navLinks').classList.toggle('open');}</script>
+</body>
+</html>

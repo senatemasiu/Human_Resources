@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Masiu Company HR Portal – Training &amp; Development</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="topbar"><strong>Masiu Company HR Portal</strong> — Empowering our people to grow, thrive, and lead. 🌿</div>
+
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+      <div class="logo"><div class="logo-mark">👥</div>Masiu <span>Company</span></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="culture.html">Company Culture</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="benefits.html">Benefits</a></li>
+        <li><a href="training.html" class="active" aria-current="page">Training</a></li>
+        <li><a href="careers.html" class="nav-cta">View Jobs</a></li>
+      </ul>
+      <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">&#9776;</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="page-header" aria-label="Page header">
+      <div class="ph-inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span>/</span><span>Training &amp; Development</span>
+        </nav>
+        <h1>Training &amp; Development</h1>
+        <p>Invest in yourself. We provide world-class learning resources to help you grow at every stage of your career.</p>
+      </div>
+    </section>
+
+    <!-- EMBEDDED VIDEO -->
+    <section class="section" aria-labelledby="video-heading">
+      <div class="section-inner">
+        <p class="label">Featured Training</p>
+        <h2 class="section-title" id="video-heading">HR Training Video</h2>
+        <p class="section-sub" style="margin-bottom:2rem;">Watch this introduction to Human Resource Management fundamentals — covering key HR concepts every employee and manager should know.</p>
+        <div class="video-wrap">
+          <div class="video-box">
+            <!--
+              TO USE YOUR OWN VIDEO:
+              Place your video file (e.g. video.mp4) in the same folder as this HTML file,
+              then the <video> tag below will play it automatically.
+            -->
+            <video controls poster="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=840&q=80">
+              <source src="video.mp4" type="video/mp4"/>
+              Your browser does not support the HTML5 video tag.
+            </video>
+          </div>
+          <p class="video-caption">
+            ▶ HR Basics: Introduction to Human Resource Management
+            &nbsp;|&nbsp; Place your <strong>video.mp4</strong> file in the same folder to play it here.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- COURSE CATALOGUE -->
+    <section class="section bg-surface" aria-labelledby="courses-heading">
+      <div class="section-inner">
+        <p class="label">Learning Catalogue</p>
+        <h2 class="section-title" id="courses-heading">Available Courses</h2>
+        <p class="section-sub">Curated programmes for every career stage and every department at Masiu Company.</p>
+        <div class="course-list">
+          <article class="course-item">
+            <div class="course-l"><div class="c-num">01</div><div><strong>HR Fundamentals for Managers</strong><span>Employment law, performance management, and compliance basics</span></div></div>
+            <div class="course-r"><span class="c-time">🕐 6 hours</span><a href="mailto:learning@masiu-company.com" class="c-enrol">Enrol</a></div>
+          </article>
+          <article class="course-item">
+            <div class="course-l"><div class="c-num">02</div><div><strong>Effective Communication in the Workplace</strong><span>Interpersonal skills, conflict resolution, and professional writing</span></div></div>
+            <div class="course-r"><span class="c-time">🕐 4 hours</span><a href="mailto:learning@masiu-company.com" class="c-enrol">Enrol</a></div>
+          </article>
+          <article class="course-item">
+            <div class="course-l"><div class="c-num">03</div><div><strong>Diversity, Equity &amp; Inclusion (DEI) Training</strong><span>Unconscious bias awareness and inclusive workplace practices</span></div></div>
+            <div class="course-r"><span class="c-time">🕐 3 hours</span><a href="mailto:learning@masiu-company.com" class="c-enrol">Enrol</a></div>
+          </article>
+          <article class="course-item">
+            <div class="course-l"><div class="c-num">04</div><div><strong>Data-Driven HR Analytics</strong><span>HR dashboards, workforce metrics, and evidence-based decision-making</span></div></div>
+            <div class="course-r"><span class="c-time">🕐 8 hours</span><a href="mailto:learning@masiu-company.com" class="c-enrol">Enrol</a></div>
+          </article>
+          <article class="course-item">
+            <div class="course-l"><div class="c-num">05</div><div><strong>Leadership Development Programme</strong><span>Coaching, strategic thinking, and high-performance team leadership</span></div></div>
+            <div class="course-r"><span class="c-time">🕐 12 hours</span><a href="mailto:learning@masiu-company.com" class="c-enrol">Enrol</a></div>
+          </article>
+          <article class="course-item">
+            <div class="course-l"><div class="c-num">06</div><div><strong>Health &amp; Safety in the Workplace</strong><span>Compliance training and risk assessment for all employees</span></div></div>
+            <div class="course-r"><span class="c-time">🕐 2 hours</span><a href="mailto:learning@masiu-company.com" class="c-enrol">Enrol</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENTORSHIP -->
+    <section class="section" aria-labelledby="mentorship-heading">
+      <div class="section-inner">
+        <div class="two-col">
+          <img src="https://static.vecteezy.com/system/resources/previews/014/850/045/non_2x/young-business-woman-sitting-in-office-at-table-and-using-smartphone-on-desk-is-laptop-and-tablet-computer-on-screen-charts-and-graphs-woman-analyzing-data-student-learning-online-free-photo.jpg" alt="Employee mentorship session at Masiu Company"/>
+          <div>
+            <p class="label">Mentorship</p>
+            <h2 class="section-title" id="mentorship-heading">Mentorship Programme</h2>
+            <p>Our structured programme pairs junior employees with experienced leaders for a 6-month guided career development journey.</p>
+
+            <!-- Unordered list — satisfies Lists & Links requirement -->
+            <ul style="list-style:none;padding:0;margin:1.5rem 0;display:flex;flex-direction:column;gap:0.6rem;">
+              <li style="display:flex;align-items:center;gap:0.75rem;color:var(--text-muted);font-size:0.92rem;"><span style="color:var(--green);font-size:1.1rem;">✅</span> Monthly 1-on-1 sessions with your mentor</li>
+              <li style="display:flex;align-items:center;gap:0.75rem;color:var(--text-muted);font-size:0.92rem;"><span style="color:var(--green);font-size:1.1rem;">✅</span> Goal-setting and quarterly progress reviews</li>
+              <li style="display:flex;align-items:center;gap:0.75rem;color:var(--text-muted);font-size:0.92rem;"><span style="color:var(--green);font-size:1.1rem;">✅</span> Access to our internal knowledge library</li>
+              <li style="display:flex;align-items:center;gap:0.75rem;color:var(--text-muted);font-size:0.92rem;"><span style="color:var(--green);font-size:1.1rem;">✅</span> Networking events and senior leadership talks</li>
+              <li style="display:flex;align-items:center;gap:0.75rem;color:var(--text-muted);font-size:0.92rem;"><span style="color:var(--green);font-size:1.1rem;">✅</span> Certificate awarded upon programme completion</li>
+            </ul>
+            <a href="mailto:learning@masiu-company.com" class="btn-primary">Apply for Mentorship →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STAFF IMAGES ON TRAINING PAGE -->
+    <section class="section bg-surface" aria-labelledby="trainers-heading">
+      <div class="section-inner">
+        <p class="label">Our Trainers</p>
+        <h2 class="section-title" id="trainers-heading">Meet the L&amp;D Team</h2>
+        <p class="section-sub">Our dedicated Learning &amp; Development specialists design and deliver all training programmes.</p>
+        <div class="staff-grid">
+          <article class="staff-card"><img src="https://i.pinimg.com/originals/cf/99/e7/cf99e73e92c0707f8165a0b6b727b3e1.jpg" alt="Lerato Dlamini – L&D Specialist"/><h4>Lerato Dlamini</h4><p>lerato.d@masiu-company.com</p><span class="staff-role">L&amp;D Lead</span></article>
+          <article class="staff-card"><img src="https://img.freepik.com/premium-photo/front-view-mid-body-shot-extremely-handsome-black-male-model-dressed-as-lawyer-smiling_1078199-1423.jpg" alt="Michael Peters – Training Coordinator"/><h4>Michael Peters</h4><p>michael.p@masiu-company.com</p><span class="staff-role">Training Coord.</span></article>
+          <article class="staff-card"><img src="https://www.slaughterandmay.com/media/npcesoo2/kimpton-aasha-1920x1080.jpg?cc=0.31460492227979275,0,0.12289507772020726,0&v=1dac23ac492d5e0" alt="Naledi Tau – DEI Trainer"/><h4>Naledi Tau</h4><p>naledi.t@masiu-company.com</p><span class="staff-role">DEI Trainer</span></article>
+          <article class="staff-card"><img src="https://t3.ftcdn.net/jpg/09/24/08/80/360_F_924088078_ONBQuACdGRkj33Ivxah5OYX5bt5RldoS.jpg" alt="George Mohlomi – Leadership Coach"/><h4>George Mohlomi</h4><p>george.m@masiu-company.com</p><span class="staff-role">Leadership Coach</span></article>
+        </div>
+      </div>
+    </section>
+
+    <div class="cta-banner">
+      <h2>Ready to Grow Your Career?</h2>
+      <p>Enrol in a course today or apply to our mentorship programme — your growth starts now.</p>
+      <div class="cta-btns">
+        <a href="mailto:learning@masiu-company.com" class="btn-white">Contact L&amp;D Team</a>
+        <a href="benefits.html" class="btn-outline" style="border-color:rgba(255,255,255,0.4);color:#fff;">See All Benefits</a>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">Masiu <span>Company</span></div><p>The Masiu Company HR Portal — your central hub for people, culture, careers, and growth.</p></div>
+      <div class="footer-col"><h4>Portal</h4><ul><li><a href="index.html">Home</a></li><li><a href="culture.html">Company Culture</a></li><li><a href="careers.html">Careers</a></li><li><a href="benefits.html">Benefits</a></li><li><a href="training.html">Training</a></li></ul></div>
+      <div class="footer-col"><h4>HR Policies</h4><ul><li><a href="#leave-policy">Leave Policy</a></li><li><a href="#code-of-conduct">Code of Conduct</a></li><li><a href="#remote-work">Remote Work</a></li><li><a href="#anti-harassment">Anti-Harassment</a></li></ul></div>
+      <div class="footer-col"><h4>Contact HR</h4><ul><li><a href="mailto:hr@masiu-company.com">hr@masiu-company.com</a></li><li><a href="tel:+26622315800">+266 22 315 800</a></li><li><a href="mailto:learning@masiu-company.com">learning@masiu-company.com</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2025 Masiu Company Human Resources Portal. All rights reserved.</span><span>Maseru, Lesotho 🇱🇸</span></div>
+  </footer>
+  <script>function toggleMenu(){document.getElementById('navLinks').classList.toggle('open');}</script>
+</body>
+</html>

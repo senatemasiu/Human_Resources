@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Masiu Company HR Portal – Careers &amp; Recruitment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="topbar"><strong>Masiu Company HR Portal</strong> — Empowering our people to grow, thrive, and lead. 🌿</div>
+
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+      <div class="logo"><div class="logo-mark">👥</div>Masiu <span>Company</span></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="culture.html">Company Culture</a></li>
+        <li><a href="careers.html" class="active" aria-current="page">Careers</a></li>
+        <li><a href="benefits.html">Benefits</a></li>
+        <li><a href="training.html">Training</a></li>
+        <li><a href="careers.html" class="nav-cta">View Jobs</a></li>
+      </ul>
+      <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">&#9776;</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="page-header" aria-label="Page header">
+      <div class="ph-inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span>/</span><span>Careers &amp; Recruitment</span>
+        </nav>
+        <h1>Careers &amp; Recruitment</h1>
+        <p>Find your next opportunity at Masiu Company. We are always looking for talented, passionate people to join our growing team.</p>
+      </div>
+    </section>
+
+    <!-- JOB VACANCY LISTINGS -->
+    <section class="section" aria-labelledby="vacancies-heading">
+      <div class="section-inner">
+        <p class="label">Open Positions</p>
+        <h2 class="section-title" id="vacancies-heading">Current Job Vacancies</h2>
+        <p class="section-sub">18 roles currently open across all departments. Updated weekly.</p>
+
+        <!-- Filter buttons -->
+        <div class="job-filters" role="group" aria-label="Filter jobs by department">
+          <button class="jf-btn active" onclick="filterJobs(this,'all')">All Departments</button>
+          <button class="jf-btn" onclick="filterJobs(this,'hr')">Human Resources</button>
+          <button class="jf-btn" onclick="filterJobs(this,'tech')">Technology</button>
+          <button class="jf-btn" onclick="filterJobs(this,'finance')">Finance</button>
+          <button class="jf-btn" onclick="filterJobs(this,'management')">Management</button>
+        </div>
+
+        <!-- JOB LIST — unordered list of job articles -->
+        <div class="job-list" role="list">
+
+          <article class="job-item" data-dept="hr" role="listitem">
+            <div class="job-l">
+              <div class="job-dept-icon" aria-hidden="true">👔</div>
+              <div>
+                <h3>Senior HR Business Partner</h3>
+                <p>📍 Maseru, Lesotho &nbsp;·&nbsp; 💰 Competitive Salary &nbsp;·&nbsp; Posted 2 days ago</p>
+              </div>
+            </div>
+            <div class="job-r">
+              <span class="job-badge badge-full">Full-Time</span>
+              <a href="mailto:careers@masiu-company.com" class="job-apply">Apply Now</a>
+            </div>
+          </article>
+
+          <article class="job-item" data-dept="hr" role="listitem">
+            <div class="job-l">
+              <div class="job-dept-icon" aria-hidden="true">🔍</div>
+              <div>
+                <h3>Talent Acquisition Specialist</h3>
+                <p>📍 Remote &nbsp;·&nbsp; 💰 M18,000 – M24,000 /month &nbsp;·&nbsp; Posted 5 days ago</p>
+              </div>
+            </div>
+            <div class="job-r">
+              <span class="job-badge badge-full">Full-Time</span>
+              <a href="mailto:careers@masiu-company.com" class="job-apply">Apply Now</a>
+            </div>
+          </article>
+
+          <article class="job-item" data-dept="hr" role="listitem">
+            <div class="job-l">
+              <div class="job-dept-icon" aria-hidden="true">📚</div>
+              <div>
+                <h3>Learning &amp; Development Coordinator</h3>
+                <p>📍 Johannesburg, South Africa &nbsp;·&nbsp; 💰 M15,000 /month &nbsp;·&nbsp; Posted 1 week ago</p>
+              </div>
+            </div>
+            <div class="job-r">
+              <span class="job-badge badge-contract">Contract</span>
+              <a href="mailto:careers@masiu-company.com" class="job-apply">Apply Now</a>
+            </div>
+          </article>
+
+          <article class="job-item" data-dept="finance" role="listitem">
+            <div class="job-l">
+              <div class="job-dept-icon" aria-hidden="true">💳</div>
+              <div>
+                <h3>Payroll &amp; Benefits Administrator</h3>
+                <p>📍 Maseru, Lesotho &nbsp;·&nbsp; 💰 M12,000 – M16,000 /month &nbsp;·&nbsp; Posted 3 days ago</p>
+              </div>
+            </div>
+            <div class="job-r">
+              <span class="job-badge badge-full">Full-Time</span>
+              <a href="mailto:careers@masiu-company.com" class="job-apply">Apply Now</a>
+            </div>
+          </article>
+
+          <article class="job-item" data-dept="management" role="listitem">
+            <div class="job-l">
+              <div class="job-dept-icon" aria-hidden="true">🏢</div>
+              <div>
+                <h3>Organisational Development Manager</h3>
+                <p>📍 Hybrid &nbsp;·&nbsp; 💰 M30,000+ /month &nbsp;·&nbsp; Posted today</p>
+              </div>
+            </div>
+            <div class="job-r">
+              <span class="job-badge badge-full">Full-Time</span>
+              <a href="mailto:careers@masiu-company.com" class="job-apply">Apply Now</a>
+            </div>
+          </article>
+
+          <article class="job-item" data-dept="tech" role="listitem">
+            <div class="job-l">
+              <div class="job-dept-icon" aria-hidden="true">📊</div>
+              <div>
+                <h3>HR Data Analyst</h3>
+                <p>📍 Remote &nbsp;·&nbsp; 💰 M10,000 /month &nbsp;·&nbsp; Posted 1 week ago</p>
+              </div>
+            </div>
+            <div class="job-r">
+              <span class="job-badge badge-part">Part-Time</span>
+              <a href="mailto:careers@masiu-company.com" class="job-apply">Apply Now</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW TO APPLY -->
+    <section class="section bg-surface" aria-labelledby="apply-heading">
+      <div class="section-inner">
+        <div class="two-col">
+          <div>
+            <p class="label">How to Apply</p>
+            <h2 class="section-title" id="apply-heading">Our Hiring Process</h2>
+            <p>Our application process is transparent and candidate-friendly. We aim to respond to all applicants within 5 business days.</p>
+
+            <!-- ORDERED LIST — numbered steps -->
+            <ol style="margin:1.5rem 0;display:flex;flex-direction:column;gap:1rem;padding-left:0;list-style:none;">
+              <li style="display:flex;align-items:flex-start;gap:1rem;">
+                <span style="min-width:32px;height:32px;background:var(--green);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:0.85rem;flex-shrink:0;">1</span>
+                <div><strong style="display:block;color:var(--dark);">Submit Your Application</strong><span style="font-size:0.85rem;color:var(--text-muted);">Send your CV and cover letter to careers@masiu-company.com</span></div>
+              </li>
+              <li style="display:flex;align-items:flex-start;gap:1rem;">
+                <span style="min-width:32px;height:32px;background:var(--green);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:0.85rem;flex-shrink:0;">2</span>
+                <div><strong style="display:block;color:var(--dark);">Initial Screening Call</strong><span style="font-size:0.85rem;color:var(--text-muted);">30-minute call with our Talent Acquisition team</span></div>
+              </li>
+              <li style="display:flex;align-items:flex-start;gap:1rem;">
+                <span style="min-width:32px;height:32px;background:var(--green);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:0.85rem;flex-shrink:0;">3</span>
+                <div><strong style="display:block;color:var(--dark);">Competency Interview</strong><span style="font-size:0.85rem;color:var(--text-muted);">Technical or behavioural interview with the team</span></div>
+              </li>
+              <li style="display:flex;align-items:flex-start;gap:1rem;">
+                <span style="min-width:32px;height:32px;background:var(--green);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:0.85rem;flex-shrink:0;">4</span>
+                <div><strong style="display:block;color:var(--dark);">Final Interview &amp; Offer</strong><span style="font-size:0.85rem;color:var(--text-muted);">Meet the hiring manager, reference checks, then offer</span></div>
+              </li>
+            </ol>
+            <a href="mailto:careers@masiu-company.com" class="btn-primary" style="margin-top:1rem;">Send Your Application →</a>
+          </div>
+          <img src="https://www.shrofile.com/blog/wp-content/uploads/2022/05/Recruitment-process.jpg" alt="Interview room at Masiu Company offices"/>
+        </div>
+      </div>
+    </section>
+
+    <div class="cta-banner">
+      <h2>Don't See the Right Role?</h2>
+      <p>Send a speculative application — we are always open to meeting talented people.</p>
+      <div class="cta-btns">
+        <a href="mailto:careers@masiu-company.com" class="btn-white">Send Speculative CV</a>
+        <a href="culture.html" class="btn-outline" style="border-color:rgba(255,255,255,0.4);color:#fff;">Our Culture</a>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">Masiu <span>Company</span></div><p>The Masiu Company HR Portal — your central hub for people, culture, careers, and growth.</p></div>
+      <div class="footer-col"><h4>Portal</h4><ul><li><a href="index.html">Home</a></li><li><a href="culture.html">Company Culture</a></li><li><a href="careers.html">Careers</a></li><li><a href="benefits.html">Benefits</a></li><li><a href="training.html">Training</a></li></ul></div>
+      <div class="footer-col"><h4>HR Policies</h4><ul><li><a href="#leave-policy">Leave Policy</a></li><li><a href="#code-of-conduct">Code of Conduct</a></li><li><a href="#remote-work">Remote Work</a></li><li><a href="#anti-harassment">Anti-Harassment</a></li></ul></div>
+      <div class="footer-col"><h4>Contact HR</h4><ul><li><a href="mailto:hr@masiu-company.com">hr@masiu-company.com</a></li><li><a href="tel:+26622315800">+266 22 315 800</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2025 Masiu Company Human Resources Portal. All rights reserved.</span><span>Maseru, Lesotho 🇱🇸</span></div>
+  </footer>
+  <script>
+    function toggleMenu(){document.getElementById('navLinks').classList.toggle('open');}
+    function filterJobs(btn,dept){
+      document.querySelectorAll('.jf-btn').forEach(b=>b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.job-item').forEach(item=>{
+        item.style.display=(dept==='all'||item.dataset.dept===dept)?'flex':'none';
+      });
+    }
+  </script>
+</body>
+</html>
